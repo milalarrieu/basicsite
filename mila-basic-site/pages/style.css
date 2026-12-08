@@ -1,0 +1,308 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Quicksand', sans-serif;
+    color: #222;
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+/* HEADER AND LOGO (No outer borders, full width) */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 5%;
+    min-height: 105px;
+    background-color: #fff;
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* Diamond-shaped logo */
+header > a.logo {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #222;
+    border-radius: 10px;
+    transform: rotate(45deg);
+    text-decoration: none;
+    color: #222;
+}
+
+header > a.logo strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    transform: rotate(-45deg);
+}
+
+/* NAVIGATION MENU */
+nav ul {
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 24px;
+    border: 1.5px solid #222;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #222;
+    font-weight: 700;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #e9d8c5;
+}
+
+/* HERO SECTION (Golden Gate extended downward, full width, no side borders) */
+.hero {
+    width: 100%;
+    min-height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically centers the box in the middle of the image */
+    align-items: center;
+    padding: 80px 5%; /* Equal top and bottom padding keeps it centered */
+    text-align: center;
+    background-color: #2c3e50;
+    background-image: url('../images/london.jpg');
+    background-size: cover;
+    background-position: center 50%;
+    background-repeat: no-repeat;
+}
+
+/* Transparent black box with white text so the Golden Gate shows through */
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 25px 40px;
+    border-radius: 12px;
+    max-width: 700px;
+}
+
+.hero-content h1 {
+    margin: 0 0 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.hero-content p {
+    margin: 0 0 20px;
+    font-size: 16px;
+    color: #f0f0f0;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 10px 26px;
+    background-color: #ffffff;
+    color: #222222;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #e9d8c5;
+}
+
+/* POPULAR DESTINATIONS SECTION (Full width, no borders) */
+#destinations {
+    width: 100%;
+    padding: 50px 5%;
+    background-color: #fff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    margin: 0 0 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+}
+
+.section-heading p {
+    margin: 0;
+    color: #555;
+}
+
+.destination-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+}
+
+/* INDIVIDUAL DESTINATION CARDS */
+.destination-card {
+    flex: 1 1 280px;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.destination-card img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-content h3 {
+    margin: 0 0 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.card-content p {
+    margin: 0 0 16px;
+    font-size: 15px;
+    color: #444;
+}
+
+.card-content a {
+    display: inline-block;
+    padding: 8px 22px;
+    color: #222;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1.5px solid #222;
+    border-radius: 6px;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+.card-content a:hover {
+    background-color: #e9d8c5;
+}
+
+/* =========================================================
+   DESTINATION DETAIL PAGES (After clicking "Learn More")
+   ========================================================= */
+.destination-detail {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 45px;
+    width: 100%;
+    padding: 40px 5% 60px;
+}
+
+/* Large image in the top left taking up significant space */
+.detail-image-container {
+    flex: 1 1 52%;
+    min-width: 320px;
+}
+
+.detail-image-container img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Expanded description beside the image */
+.detail-info {
+    flex: 1 1 40%;
+    min-width: 300px;
+}
+
+.detail-info h1 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+}
+
+.detail-info h2 {
+    margin-top: 28px;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.detail-info p {
+    margin-bottom: 16px;
+    font-size: 16px;
+    color: #333;
+}
+
+.detail-info ul {
+    padding-left: 20px;
+    margin-bottom: 28px;
+}
+
+.detail-info li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 1.5px solid #222;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #222;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background-color: #e9d8c5;
+}
+
+/* FOOTER */
+footer {
+    width: 100%;
+    padding: 25px 5%;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    border-top: 1px solid #eaeaea;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 420px;
+        padding: 50px 5% 120px;
+    }
+
+    .hero-content h1 {
+        font-size: 26px;
+    }
+
+    .detail-image-container img {
+        height: 350px;
+    }
+}
